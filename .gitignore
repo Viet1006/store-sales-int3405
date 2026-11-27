@@ -1,0 +1,8 @@
+# Môi trường Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dữ liệu cuộc thi: tải từ Kaggle (luật cuộc thi không cho phân phối lại, train.csv > 100 MB)
+store-sales-time-series-forecasting/
+*.zip
